@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+*.safetensors
+*.h5ad
+predictions.json
+evidence.json
+candidates.csv
+viability.csv
