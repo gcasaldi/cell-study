@@ -1,0 +1,5 @@
+# CellGemma integration — v0.3
+
+The public GitHub Pages workspace links to hub.html, a read-only public Hugging Face metadata client. It queries fixed model and dataset API URLs, displays their current immutable revisions and links to official assets if listed. It sends no workspace content or tokens. CORS/network failures are explicit; the link fallback remains available. The Colab notebook runs the repository's Python pilot on a user-supplied GPU runtime, resolves the actual model revision, runs core tests and exports predictions.json. No hosted inference or GPU is provided by GitHub Pages. No full Tahoe data are automatically downloaded; the notebook obtains the official sample controls and decoder files through hf_hub_download. The raw Tahoe dataset is linked for subsequent independent analysis; training overlap must be investigated. Neither GPU inference nor browser network tests have been executed in this session.
+
+Official sources: https://gemma.ai/models/cellgemma/inference/ ; https://huggingface.co/google/cellgemma-e4b ; https://huggingface.co/datasets/tahoebio/Tahoe-100M ; https://huggingface.co/datasets/arcinstitute/PIE_tahoe100m
